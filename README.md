@@ -1,5 +1,5 @@
 
-# HR Analytics Dashboard – IBM Employee Attrition Analysis (Tableau)
+# HR Analytics Dashboard – IBM Employee Attrition Analysis (Using Tableau)
 
 ## 📌 Project Overview
 This project presents an exploratory HR analytics dashboard built using Tableau to analyze employee demographics, job roles, compensation, and workforce distribution. The dashboard enables HR teams to understand employee structure and identify patterns that may influence attrition and retention strategies.
